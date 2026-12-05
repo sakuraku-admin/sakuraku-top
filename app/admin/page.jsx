@@ -829,10 +829,7 @@ const styles = {
   },
 
   calendarScroll: {
-    maxHeight: "560px",
-    overflowY: "auto",
-    overflowX: "hidden",
-    WebkitOverflowScrolling: "touch",
+    overflow: "visible",
     borderRadius: "18px",
     background: "#fffdfa",
     border: "1px solid #ece1d8",
