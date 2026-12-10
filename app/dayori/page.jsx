@@ -10,6 +10,8 @@ export const metadata = {
   1枚だけなら、1つだけ書けばOKです。
 */
 const DAYORI_IMAGES = [
+  "261201.png",
+  "261202.png",
   "dayori-1103.png",
   "dayori-1102.png",
   "dayori-1101.png",
