@@ -12,6 +12,7 @@ export const metadata = {
 const DAYORI_IMAGES = [
   "dayori-1201.png",
   "dayori-1202.png",
+  "dayori-1203.png",
   "dayori-1103.png",
   "dayori-1102.png",
   "dayori-1101.png",
